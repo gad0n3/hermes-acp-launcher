@@ -1,0 +1,8 @@
+#!/bin/sh
+# Hermes Agent ACP Launcher
+# This script is the entry point for the ACP Registry distribution.
+# It expects `hermes` to be installed and on PATH.
+# 
+# Install Hermes: https://hermes-agent.nousresearch.com/docs
+
+exec hermes acp "$@"
